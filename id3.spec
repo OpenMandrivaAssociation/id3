@@ -1,6 +1,6 @@
 %define name id3
 %define version 0.78
-%define release 7
+%define release 8
 
 Summary: Command line ID3 tagger
 Name: %{name}
@@ -10,7 +10,7 @@ Source0: http://home.wanadoo.nl/squell/files/%{name}-%{version}.tar.bz2
 Patch: id3-0.78-missing-headers.patch
 License: BSD
 Group: Sound
-Url: https://home.wanadoo.nl/squell/id3.html
+Url: https://devel.ringlet.net/audio/id3/
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
 BuildRequires:	make
